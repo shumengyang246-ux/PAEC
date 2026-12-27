@@ -20,7 +20,7 @@ def main() -> None:
     parser.add_argument("--model_path", required=True)
     parser.add_argument(
         "--dataset_path",
-        default="/lustre/home/zdhs0108/ysm/data/minervamath/test.jsonl",
+        default="data/minervamath/test.jsonl",
     )
     parser.add_argument("--temperature", type=float, default=0.6)
     parser.add_argument("--max_new_tokens", type=int, default=8192)
@@ -31,7 +31,7 @@ def main() -> None:
     parser.add_argument("--max_samples", type=int, default=-1)
     parser.add_argument(
         "--output_dir",
-        default="/lustre/home/zdhs0108/ysm/eval_results/minervamath",
+        default="eval_results/minervamath",
     )
     args = parser.parse_args()
 

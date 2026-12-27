@@ -38,7 +38,7 @@ class BenchmarkSpec:
 BENCHMARK_SPECS: Dict[str, BenchmarkSpec] = {
     "aime24": BenchmarkSpec(
         name="aime24",
-        path="/root/ysm/data/AIME24/data/aime2024.parquet",
+        path="data/AIME24/data/aime2024.parquet",
         question_key="problem",
         answer_key="solution",
         n=32,
@@ -46,7 +46,7 @@ BENCHMARK_SPECS: Dict[str, BenchmarkSpec] = {
     ),
     "aime25": BenchmarkSpec(
         name="aime25",
-        path="/root/ysm/data/AIME25/aime2025.jsonl",
+        path="data/AIME25/aime2025.jsonl",
         question_key="problem",
         answer_key="answer",
         n=32,
@@ -54,7 +54,7 @@ BENCHMARK_SPECS: Dict[str, BenchmarkSpec] = {
     ),
     "aime26": BenchmarkSpec(
         name="aime26",
-        path="/root/ysm/data/AIME26/aime2026.jsonl",
+        path="data/AIME26/aime2026.jsonl",
         question_key="problem",
         answer_key="answer",
         n=32,
@@ -62,7 +62,7 @@ BENCHMARK_SPECS: Dict[str, BenchmarkSpec] = {
     ),
     "math500": BenchmarkSpec(
         name="math500",
-        path="/root/ysm/data/MATH-500/math500.jsonl",
+        path="data/MATH-500/math500.jsonl",
         question_key="problem",
         answer_key="answer",
         n=8,
@@ -70,7 +70,7 @@ BENCHMARK_SPECS: Dict[str, BenchmarkSpec] = {
     ),
     "amc23": BenchmarkSpec(
         name="amc23",
-        path="/root/ysm/data/AMC23/AMC23.parquet",
+        path="data/AMC23/AMC23.parquet",
         question_key="question",
         answer_key="answer",
         n=16,
@@ -486,7 +486,7 @@ def override_paths_from_args(args: argparse.Namespace) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Evaluate one model on 5 benchmarks from 实验评估脚本编写.pdf"
+        description="Evaluate one model on five reasoning benchmarks"
     )
     parser.add_argument("--model_path", type=str, required=True)
     parser.add_argument("--benchmarks", type=str, default="all")
